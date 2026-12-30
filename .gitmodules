@@ -2,6 +2,9 @@
 	path = .registry
 	url = https://github.com/r-universe-org/cran-to-git
 	branch = HEAD
+[submodule "bayesSampleMix"]
+	path = bayesSampleMix
+	url = https://github.com/dapr12/bayessamplemix
 [submodule "ordpp"]
 	path = ordpp
 	url = https://github.com/dapr12/ordpp
